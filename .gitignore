@@ -1,0 +1,7 @@
+.app/Lib/ 
+.app/Scripts/ 
+.app/Include/ 
+.app/share/ 
+.app/.idea/ 
+.app/pyvenv.cfg 
+.idea/ 
